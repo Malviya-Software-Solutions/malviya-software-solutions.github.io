@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy and Terms &amp; Conditions | Split Bills</title>
+  <style>
+    body { font: 1rem/1.6 system-ui, sans-serif; color: #19231e; background: #f6f5ee; margin: 0; }
+    main, footer { max-width: 45rem; margin: auto; padding: 1.5rem; overflow-wrap: anywhere; }
+    a { color: #165440; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    section { scroll-margin-top: 1rem; }
+    section + section { border-top: 1px solid #d2dad5; margin-top: 2rem; padding-top: 1rem; }
+    footer { border-top: 1px solid #d2dad5; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy and Terms &amp; Conditions</h1>
+    <p>Split Bills by Malviya Software Solutions</p>
+    <p>Effective 10 December 2026 · Version 2026-12-10.1</p>
+    <nav aria-label="Legal documents"><a href="#privacy-policy">Privacy Policy</a> · <a href="#terms">Terms &amp; Conditions</a></nav>
+    <section id="privacy-policy">
+<h2>Privacy Policy</h2>
+<p>This policy explains how Split Bills (the app and its web companion) collects, uses, shares, stores, and protects information for its current expense-sharing features, who can see it, and the choices available to you. The operator named above is the data controller for information submitted to Split Bills; Firebase and other providers process it on the operator’s instructions.</p>
+<h3>1. Account information</h3>
+<p>Firebase Authentication processes your email&#47;password sign-in or Google sign-in. Split Bills stores your account ID, name, email, default currency, default split preference, appearance preference, profile creation time, and other profile preferences. Google sign-in supplies basic account identity, such as your name and email; the app does not request access to Gmail or Google Drive. Passwords are handled by Firebase Authentication rather than stored in profile or expense records in Split Bills.</p>
+<h3>2. Information we collect and why</h3>
+<p>We collect only what is needed to create an account, connect people, create groups, calculate balances, sync changes, send invitations, and keep an audit trail: account identifiers, names, email or phone details, group and member records, expense and settlement information, dates, currency, notes, photos, receipts, activity events, and technical timestamps. We use this information to authenticate you, provide the requested features, prevent abuse, troubleshoot failures, enforce access rules, and respond to support or legal requests. We do not use these records for targeted advertising or sell them.</p>
+<h3>3. Shared financial and activity data</h3>
+<p>We store group names, categories, currencies, members, shared group-photo thumbnails, optional trip start&#47;end dates, contact details, expense dates, receipt thumbnails, descriptions, amounts, notes, payers, participants, split allocations, settlement records, balances, timestamps, and the account responsible for changes. Revision history, audit entries, and command receipts support accurate accounting, retries, and conflict handling. These records are used to calculate balances and display group history and activity.</p>
+<h3>4. Optional group photos and receipt thumbnails</h3>
+<p>You can choose a group photo or receipt image from your photo library or take one with the camera. The app processes only the image you choose, crops and compresses it into a small JPEG thumbnail, and removes photo metadata before saving it with the group or expense in Firestore. Group members can see those thumbnails and dates. Receipt images are small previews, not full-size document archives. The full original photo is not uploaded. You can remove a selected photo before creating the group, and manage camera or photo permissions in your device settings.</p>
+<h3>5. Optional device contacts and permissions</h3>
+<p>On Android and iOS, member selection requests read-only access to device contacts. The app reads names, phone numbers, and email addresses locally to let you search and choose people. The address book is not uploaded in bulk. Only contact details you select and submit are sent for account lookup or group membership. You can decline or revoke contacts permission in device settings and enter member details manually. The web app does not read your device address book. The Android app requests internet and read-contacts access for these features; it does not request location, microphone, SMS, call-log, or installed-app access.</p>
+<h3>6. Who can see shared information</h3>
+<p>Members of a group can read its shared details, member contact information, expenses, balances, and ledger. New members can access existing expense history. Activity visibility follows the membership recorded for each event. Authorized group members can look up an account by exact email, international phone number, or account ID to add that person; the lookup returns an account ID and display name when a matching profile exists. Avoid putting sensitive personal information in descriptions or notes. Members may retain copies or exports outside the app.</p>
+<h3>7. Invitations and service providers</h3>
+<p>Google Firebase provides authentication, Firestore storage, Cloud Functions, and web hosting. If invitation email delivery is enabled, the configured SMTP provider processes the recipient’s email, name, group name, and invitation or membership message. We keep invitation and delivery status records to manage delivery and acceptance. Invitation links expire after seven days; expiration does not automatically delete the associated records. Verification and password-reset emails are handled by Firebase. Providers may process technical information, such as IP addresses and operational logs, to deliver and secure their services.</p>
+<h3>8. Device storage and exports</h3>
+<p>The app saves the appearance preference and an account-scoped queue of pending changes on your device. Firebase SDKs may retain authentication state and cached data according to platform behavior. Signing out does not erase pending changes or cloud records. You can review and discard pending changes in Account. Copying a CSV export or account ID places that information on your clipboard, where your operating system and other permitted apps may access it.</p>
+<h3>9. Storage, security, and retention</h3>
+<p>The configured Firestore database and command functions use the Mumbai region. Authentication, hosting, email, and other provider operations may process information in other countries. Authentication and membership checks restrict client access to account and group data, but no service can guarantee absolute security. Shared records, audit history, command receipts, and invitation records currently have no automatic deletion schedule. Soft-deleted expenses remain restorable. Archiving a group, signing out, and uninstalling do not delete server records. After we verify your request, we delete your sign-in account, profile, and associated personal data. We may retain limited records needed for security, dispute resolution, or legal obligations, and minimize or de-identify shared expense history needed by other group members. We will explain any retention that applies to your request.</p>
+<h3>10. Your choices, rights, and requests</h3>
+<p>You can edit your display name and default currency, change the device theme, decline contacts permission, export group expenses, and discard pending changes. Depending on the law where you live, you may request access, correction, portability, objection, restriction, or deletion of your personal information, or complain to your local privacy authority. For account and data deletion, select Delete account in Account or email the privacy contact below. Send your request from the email address registered with Split Bills. Include your account ID if available. You can request deletion even if you can no longer sign in. We may ask you to verify ownership.</p>
+<h3>11. Security, international processing, and automated decisions</h3>
+<p>Firebase encrypts supported services in transit and at rest, while Split Bills applies authenticated, member-only Firestore rules and server-side validation. No online service can promise absolute security. Firebase Authentication is processed in the United States and other Firebase services may use global infrastructure; the Mumbai Firestore and Functions location does not make every provider operation India-only. Split Bills does not make legal, credit, lending, or eligibility decisions by automated profiling and does not use the data for targeted advertising.</p>
+<h3>12. Advertising, children, and updates</h3>
+<p>The current app does not integrate advertising, Google Analytics, or Crashlytics SDKs, and has no feature for selling personal information. The service is not designed for children who cannot lawfully create an account; contact the app provider if you believe a child’s information was submitted improperly. Changes to this policy will be reflected in its version and effective date. The app name and operator shown above should match the public store listing and the external privacy-policy page.</p>
+<h3>13. Legal acknowledgement</h3>
+<p>Before email or Google authentication, the app shows a checked-by-default acknowledgement linking these Terms &amp; Conditions and this Privacy Policy. You can clear it to stop authentication. The checkbox state is form state only; this release does not write a separate acceptance receipt or use it as a substitute for any consent record required by applicable law.</p>
+<h3>Contact</h3>
+<p>For support, privacy questions, or a request to access, correct, or delete data, contact Malviya Software Solutions at softwaremalviya@gmail.com. Include your account ID and request, but never your password or a sign-in token.</p>
+</section>
+<section id="terms">
+<h2>Terms &amp; Conditions</h2>
+<p>These terms describe your use of Split Bills to organize shared expenses, track balances, and record repayments. Read them together with our Privacy Policy before continuing.</p>
+<h3>1. Your account</h3>
+<p>Use accurate account information and keep your sign-in credentials secure. Sign in with email and password or your Google account. Some features, including claiming an emailed group invitation, require a verified email address. Use the app only if you can enter into these terms under the laws that apply to you.</p>
+<h3>2. Shared expenses and balances</h3>
+<p>Split Bills records group and one-to-one expenses, notes, multiple payers, and equal, exact, percentage, or share-based splits. Check amounts, participants, currency, and allocations before saving. Balances and simplified repayment suggestions depend on the records entered by members. Each group uses its selected currency; Split Bills does not convert between currencies.</p>
+<h3>3. Payments happen outside Split Bills</h3>
+<p>Cash, UPI, and bank-transfer settlements are records of payments made outside the app. Split Bills does not hold funds, initiate or verify transfers, or provide banking, lending, debt collection, tax, or financial advice. Confirm payment with the other person. A settlement entry alone is not proof that money changed hands.</p>
+<h3>4. Group access and invitations</h3>
+<p>Group members can view shared group details and financial history and use the available editing and member-management features. Members added later can view existing group expense history. Only add people and share contact details when you are authorized to do so. Do not send unwanted invitations. Email delivery depends on sender configuration and the recipient’s mail service. Invitation links expire and can be replaced when resent.</p>
+<h3>5. Responsible use</h3>
+<p>Do not submit unlawful or abusive content, impersonate others, create misleading financial records, misuse another person’s data, attempt unauthorized access, or interfere with the service. You remain responsible for the information you submit and for resolving expense or payment disputes with the people involved.</p>
+<h3>6. Your content and Split Bills rights</h3>
+<p>You keep ownership of names, descriptions, notes, photos, and other content you submit. You give Split Bills a limited permission to host, process, display, and back up that content only to provide the expense-sharing features and protect the service. Do not upload content that you do not have permission to share. The app’s names, interface, code, and service design remain protected by their respective owners. You may not copy, reverse engineer, resell, or misuse the service or its security controls.</p>
+<h3>7. Sync, edits, and exports</h3>
+<p>Pending changes are stored on your device and may require a connection and retry before they become confirmed records. Conflicts or rejected changes may need review or discard. Deleting an expense hides it from active accounting and allows restoration; revision and audit records remain. CSV exports and clipboard copies may include other members’ information. Keep those copies secure and share them only when authorized.</p>
+<h3>8. Third-party services and payments</h3>
+<p>Firebase, Google sign-in, email delivery, device operating systems, and other third-party services have their own terms and outages. You are responsible for complying with those terms. Split Bills does not charge, hold, route, or verify money in this release; any bank, UPI, card, or cash payment happens outside the app and is your responsibility.</p>
+<h3>9. Availability and responsibility</h3>
+<p>The service may be interrupted or changed, and records may contain errors. Keep independent records of important payments and review balances with other members. To the extent permitted by applicable law, the service is provided as available without a guarantee of uninterrupted operation or error-free results. Nothing in these terms limits rights or liabilities that applicable law does not allow to be limited.</p>
+<h3>10. Stopping use, deletion, and policy changes</h3>
+<p>You may stop using Split Bills and sign out at any time. Signing out or uninstalling does not delete shared records or settle outstanding balances. To request account and data deletion, use Delete account in Account or email the privacy contact below. Requests may require identity verification and may need coordination with other group members when shared financial records are involved. Updated terms will show a new version and effective date in the app. Review the current documents before continuing to use the service.</p>
+<h3>Contact</h3>
+<p>For support, privacy questions, or a request to access, correct, or delete data, contact Malviya Software Solutions at softwaremalviya@gmail.com. Include your account ID and request, but never your password or a sign-in token.</p>
+</section>
+  </main>
+  <footer>
+    <a href="#privacy-policy">Privacy Policy</a> · <a href="#terms">Terms &amp; Conditions</a> ·
+    <a href="delete-account.html">Delete account</a>
+  </footer>
+</body>
+</html>
